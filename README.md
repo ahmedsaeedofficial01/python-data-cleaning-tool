@@ -139,12 +139,32 @@ Run the tests:
 python -m unittest discover -s tests -v
 ```
 
+## Tests
+
+The tool is covered by 19 `unittest` tests (column names, value cleaning, dataset cleaning, CSV/Excel round-trips, and friendly error handling). Run them with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Actual test output (26 December 2026, Python 3.12):
+
+```text
+Ran 19 tests in 0.394s
+
+OK
+```
+
+The same suite runs automatically on every push via GitHub Actions.
+
 ## Project structure
 
 ```text
 python-data-cleaning-tool/
 ├── README.md
+├── LICENSE
 ├── requirements.txt
+├── .github/workflows/tests.yml  # CI: runs the unittest suite
 ├── .gitignore
 ├── src/
 │   └── clean_data.py            # Main tool: reading, cleaning, writing, CLI
