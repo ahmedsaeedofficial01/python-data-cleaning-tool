@@ -1,10 +1,10 @@
 # Python Data Cleaning Tool
 
-A beginner-friendly command-line tool that cleans messy CSV and Excel (`.xlsx`) datasets: it standardizes column names, trims extra spaces, converts currency strings and inconsistent dates into clean formats, reports missing values, removes duplicate rows, and exports the cleaned data with a clear report.
+A beginner-friendly command-line tool that cleans messy CSV and Excel (`.xlsx`) datasets: it standardises column names, trims extra spaces, converts currency strings and inconsistent dates into clean formats, reports missing values, removes duplicate rows, and exports the cleaned data with a clear report.
 
 ## Overview
 
-Business data often arrives messy — inconsistent capitalization, dates written five different ways, prices stored as text like `Rs 1,250`, duplicate rows, and missing values hidden as `N/A` or `-`. This tool cleans those common problems automatically and explains exactly what it changed.
+Business data often arrives messy — inconsistent capitalisation, dates written five different ways, prices stored as text like `Rs 1,250`, duplicate rows, and missing values hidden as `N/A` or `-`. This tool cleans those common problems automatically and explains exactly what it changed.
 
 It is built with the Python standard library plus `openpyxl` for Excel files, so it is easy to run and easy to read. Every function is commented in plain English.
 
@@ -15,14 +15,14 @@ Before data can be analysed in Excel, Python, or a dashboard, it must be consist
 ## Features
 
 - Reads **CSV** and **Excel (`.xlsx`)** files
-- Standardizes column names: `"Unit Price (PKR)"` → `unit_price_pkr`
+- Standardises column names: `"Unit Price (PKR)"` → `unit_price_pkr`
 - Trims unnecessary spaces and collapses repeated inner spaces
 - Converts numeric strings to real numbers: `"Rs 1,250"` → `1250`, `"450.00"` → `450`
 - Preserves codes with leading zeros (for example `00123` stays text)
 - Converts common date formats to ISO format: `26/12/2026`, `20 Dec 2026` → `2026-12-26`
 - Detects missing values (`""`, `N/A`, `null`, `-`, …) and reports them per column
 - Removes duplicate rows, even when the duplicates were formatted differently
-- Optional `--capitalize` flag for consistent capitalization (`LAHORE` / `lahore` → `Lahore`), without breaking emails or acronyms like `USB-C`
+- Optional `--capitalize` flag for consistent capitalisation (`LAHORE` / `lahore` → `Lahore`), without breaking emails or acronyms like `USB-C`
 - Exports cleaned data as CSV and/or Excel (Excel output has a bold, frozen header row and auto-fitted column widths)
 - Prints a clear cleaning report and friendly error messages
 
@@ -113,7 +113,7 @@ Clean a CSV file:
 python src/clean_data.py data/messy-sample-data.csv --output data/cleaned-sample-data.csv
 ```
 
-Clean with consistent capitalization:
+Clean with consistent capitalisation:
 
 ```bash
 python src/clean_data.py data/messy-sample-data.csv --output data/cleaned-sample-data.csv --capitalize
@@ -177,13 +177,13 @@ python-data-cleaning-tool/
 
 ## Sample data
 
-`data/messy-sample-data.csv` contains 16 fictional sales orders with deliberate problems: extra spaces, inconsistent city capitalization, five different date formats, prices as currency text, missing values, and 2 duplicate orders. All names, emails (`@example.com`), and orders are fictional demonstration data — no real business or personal data is used.
+`data/messy-sample-data.csv` contains 16 fictional sales orders with deliberate problems: extra spaces, inconsistent city capitalisation, five different date formats, prices as currency text, missing values, and 2 duplicate orders. All names, emails (`@example.com`), and orders are fictional demonstration data — no real business or personal data is used.
 
 ## What I learned
 
 - Reading and writing CSV files with Python's `csv` module
 - Using regular expressions to clean column names and numbers
-- Parsing several date formats and standardizing them to ISO format
+- Parsing several date formats and standardising them to ISO format
 - Removing duplicates while keeping the first occurrence, using a `set`
 - Building a command-line interface with `argparse`
 - Reading and writing Excel files with openpyxl
@@ -192,7 +192,7 @@ python-data-cleaning-tool/
 
 ## Limitations and future improvements
 
-- Dates are interpreted day-first (`26/12/2026` = 26 December), matching Pakistani convention; month-first dates like `12/26/2026` are not recognized.
+- Dates are interpreted day-first (`26/12/2026` = 26 December), matching Pakistani convention; month-first dates like `12/26/2026` are not recognised.
 - Only the first sheet of an Excel file is cleaned.
 - Missing values are reported and left empty; the tool does not guess or fill them.
 - Duplicate detection is exact after cleaning; near-duplicates with typos are not merged.
