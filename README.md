@@ -184,4 +184,4 @@ Developed with AI assistance. Ahmed defined the requirements and learning goals,
 
 ## License
 
-No license has been selected yet.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
