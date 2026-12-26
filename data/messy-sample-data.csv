@@ -1,0 +1,17 @@
+ Order ID ,Customer Name,City,Order Date,Product,Quantity,Unit Price (PKR),Sales Rep Email,Notes
+1001,  Ali Khan  ,LAHORE,26/12/2026,Wireless Mouse, 2 ,"Rs 1,250",ali.khan@example.com,  Urgent delivery
+1002,Fatima Noor,karachi,2026-12-20,USB-C Cable,5,450.00,fatima.noor@example.com,
+1003,  Ahmed Raza,Islamabad,20 Dec 2026,Laptop Stand,1,"PKR 3,999",ahmed.raza@example.com,N/A
+1004,Sara Ahmed,LAHORE,18-12-2026,Wireless Mouse,3,"Rs 1,250",sara.ahmed@example.com,Repeat customer
+1002,Fatima Noor,Karachi,20/12/2026,USB-C Cable,5,450,fatima.noor@example.com,
+1005,Usman Tariq,,15/12/2026,Mechanical Keyboard,1,"Rs 8,500",usman.tariq@example.com,-
+1006,  Ayesha Malik  ,rawalpindi,"December 14, 2026",Monitor Arm,2,"7,200",ayesha.malik@example.com,  Corporate order
+1007,Bilal Hussain,Multan,2026/12/12,USB-C Cable,10,450,bilal.hussain@example.com,
+1008,Hira Shahid,KARACHI,10.12.2026,Wireless Mouse,4,"Rs 1,250",,Gift wrap requested
+1009,  Omar Farooq,Peshawar,08 Dec 2026,Laptop Stand,2,"PKR 3,999",omar.farooq@example.com,
+1010,Zainab Ali,islamabad,2026-12-05,Mechanical Keyboard,1,8500,zainab.ali@example.com,Student discount applied
+1001,Ali Khan,Lahore,2026-12-26,Wireless Mouse,2,1250,ali.khan@example.com,Urgent delivery
+1011,Hassan Javed,FAISALABAD,02/12/2026,Monitor Arm,1,"Rs 7,200",hassan.javed@example.com,N/A
+1012,Maryam Aslam,Quetta,30 Nov 2026,USB-C Cable,6,450.00,maryam.aslam@example.com,
+1013,  Daniyal Sheikh  ,lahore,28-11-2026,Wireless Mouse,2,"Rs 1,250",daniyal.sheikh@example.com,  New customer
+1014,Iqra Batool,Islamabad,2026-11-25,Laptop Stand,,3999,iqra.batool@example.com,Quantity to confirm

@@ -1,0 +1,15 @@
+order_id,customer_name,city,order_date,product,quantity,unit_price_pkr,sales_rep_email,notes
+1001,Ali Khan,Lahore,2026-12-26,Wireless Mouse,2,1250,ali.khan@example.com,Urgent Delivery
+1002,Fatima Noor,Karachi,2026-12-20,USB-C Cable,5,450,fatima.noor@example.com,
+1003,Ahmed Raza,Islamabad,2026-12-20,Laptop Stand,1,3999,ahmed.raza@example.com,
+1004,Sara Ahmed,Lahore,2026-12-18,Wireless Mouse,3,1250,sara.ahmed@example.com,Repeat Customer
+1005,Usman Tariq,,2026-12-15,Mechanical Keyboard,1,8500,usman.tariq@example.com,
+1006,Ayesha Malik,Rawalpindi,2026-12-14,Monitor Arm,2,7200,ayesha.malik@example.com,Corporate Order
+1007,Bilal Hussain,Multan,2026-12-12,USB-C Cable,10,450,bilal.hussain@example.com,
+1008,Hira Shahid,Karachi,2026-12-10,Wireless Mouse,4,1250,,Gift Wrap Requested
+1009,Omar Farooq,Peshawar,2026-12-08,Laptop Stand,2,3999,omar.farooq@example.com,
+1010,Zainab Ali,Islamabad,2026-12-05,Mechanical Keyboard,1,8500,zainab.ali@example.com,Student Discount Applied
+1011,Hassan Javed,Faisalabad,2026-12-02,Monitor Arm,1,7200,hassan.javed@example.com,
+1012,Maryam Aslam,Quetta,2026-11-30,USB-C Cable,6,450,maryam.aslam@example.com,
+1013,Daniyal Sheikh,Lahore,2026-11-28,Wireless Mouse,2,1250,daniyal.sheikh@example.com,New Customer
+1014,Iqra Batool,Islamabad,2026-11-25,Laptop Stand,,3999,iqra.batool@example.com,Quantity To Confirm
