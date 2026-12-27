@@ -1,5 +1,7 @@
 # Python Data Cleaning Tool
 
+[![Tests](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedsaeedofficial01/python-data-cleaning-tool/actions/workflows/tests.yml)
+
 A beginner-friendly command-line tool that cleans messy CSV and Excel (`.xlsx`) datasets: it standardises column names, trims extra spaces, converts currency strings and inconsistent dates into clean formats, reports missing values, removes duplicate rows, and exports the cleaned data with a clear report.
 
 ## Overview
@@ -90,6 +92,26 @@ order_id,customer_name,city,order_date,product,quantity,unit_price_pkr,...
 ```
 
 The full cleaned sample output is saved in `data/cleaned-sample-data.csv`.
+
+## Before and after
+
+Actual rows from the fictional sample files in `data/` (messy input → cleaned output):
+
+| Field | Before (messy) | After (cleaned) |
+| --- | --- | --- |
+| Customer name | `  Ali Khan  ` | `Ali Khan` |
+| City | `LAHORE` | `Lahore` |
+| Order date | `26/12/2026` | `2026-12-26` |
+| Quantity | ` 2 ` (text with spaces) | `2` (number) |
+| Unit price | `Rs 1,250` | `1250` |
+| Order date (row 1003) | `20 Dec 2026` | `2026-12-20` |
+| Unit price (row 1003) | `PKR 3,999` | `3999` |
+| Notes (row 1003) | `N/A` | *(empty, reported as missing)* |
+| Duplicate order 1002 | Appears twice in different formats | Kept once; 2 duplicates removed overall (16 → 14 rows) |
+
+## Invalid input handling
+
+The tool fails with a clear message instead of a traceback or silent bad output when the input file does not exist, is not a supported CSV/Excel file, or cannot be read; these error cases are covered by the unit tests. Values it cannot confidently convert (for example an unrecognised date format) are left unchanged and visible in the output rather than guessed, and missing values are reported per column and left empty.
 
 ## Installation or setup
 
